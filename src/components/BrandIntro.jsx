@@ -292,31 +292,6 @@ export default function BrandIntro() {
                 </div>
               </div>
 
-              {/* Floating Detail Card: Bespoke Scenography Detail */}
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                className="hidden sm:flex absolute -bottom-6 -left-8 lg:-left-10 w-52 sm:w-60 bg-[#F5F0E6] p-3 border border-[#382B25]/20 shadow-2xl items-center gap-3.5 z-10"
-              >
-                <div className="w-16 h-16 sm:w-20 sm:h-20 overflow-hidden flex-shrink-0 border border-[#382B25]/15">
-                  <img
-                    src="/assets/wedding2.webp"
-                    alt="Yellow Springs Luxury Event Scenography"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="flex-1 pr-1">
-                  <span className="text-[8px] tracking-[0.25em] uppercase text-[#826958] font-bold block mb-1">
-                    Event Scenography
-                  </span>
-                  <p className="text-[11px] leading-tight text-[#382B25] font-editorial italic">
-                    Atmosphere engineered with intention.
-                  </p>
-                </div>
-              </motion.div>
-
               {/* Subtle Archive Index Marker */}
               <div className="mt-6 hidden sm:flex items-center justify-between text-[10px] tracking-[0.2em] text-[#382B25]/50 uppercase font-mono w-full">
                 <span>FOUNDING DIRECTORS • ARCHIVE</span>

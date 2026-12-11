@@ -142,56 +142,6 @@ export default function ContactPage({ onOpenPlanner }) {
         id="contact-main"
         className="relative pt-28 sm:pt-36 lg:pt-40 pb-16 sm:pb-20 lg:pb-24 px-6 md:px-12 lg:px-16 overflow-hidden"
       >
-        {/* Subtle Hand-Drawn Floral Stem & Delicate Petal Line */}
-        <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
-          <svg
-            className="w-full h-full"
-            viewBox="0 0 1200 800"
-            fill="none"
-            preserveAspectRatio="xMidYMid slice"
-          >
-            {/* Soft ambient botanical curvature spanning from headline to form */}
-            <motion.path
-              d="M 120 180 C 260 220, 380 140, 520 280 C 640 400, 780 320, 920 460"
-              stroke="#382B25"
-              strokeWidth="1.2"
-              strokeOpacity="0.14"
-              strokeDasharray="4 6"
-              fill="none"
-              initial={{ pathLength: 0, opacity: 0 }}
-              animate={{ pathLength: 1, opacity: 1 }}
-              transition={{ duration: 2.2, ease: [0.16, 1, 0.3, 1] }}
-            />
-            {/* Second micro stem curve */}
-            <motion.path
-              d="M 520 280 C 580 340, 640 310, 710 370"
-              stroke="#382B25"
-              strokeWidth="1"
-              strokeOpacity="0.18"
-              fill="none"
-              initial={{ pathLength: 0 }}
-              animate={{ pathLength: 1 }}
-              transition={{ duration: 2, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            />
-            {/* Delicate Yellow Petal Accent Inspired by Logo */}
-            <motion.g
-              initial={{ scale: 0, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ delay: 1.4, duration: 0.6, ease: 'easeOut' }}
-            >
-              {/* Petal leaf */}
-              <path
-                d="M 710 370 C 725 355, 740 365, 742 380 C 727 385, 715 378, 710 370 Z"
-                fill="#FFE600"
-                fillOpacity="0.85"
-                stroke="#382B25"
-                strokeWidth="0.8"
-              />
-              <circle cx="710" cy="370" r="2.5" fill="#382B25" />
-            </motion.g>
-          </svg>
-        </div>
-
         <div className="max-w-7xl mx-auto w-full relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             

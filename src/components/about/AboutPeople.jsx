@@ -10,7 +10,7 @@ export default function AboutPeople() {
     <section
       id="our-people"
       aria-labelledby="our-people-heading"
-      className="relative bg-[#F5F0E6] text-[#382B25] pt-10 sm:pt-14 md:pt-16 pb-20 sm:pb-24 md:pb-28 px-6 sm:px-10 lg:px-14 border-t border-[#382B25]/10 overflow-hidden"
+      className="relative bg-[#F5F0E6] text-[#382B25] pt-6 sm:pt-8 md:pt-10 pb-8 sm:pb-10 md:pb-12 px-6 sm:px-10 lg:px-14 border-t border-[#382B25]/10 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto">
         {/* ========================================================================= */}

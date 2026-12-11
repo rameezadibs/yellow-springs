@@ -53,7 +53,7 @@ export default function AboutWhyUs() {
     <section
       id="why-us"
       aria-labelledby="why-us-heading"
-      className="relative bg-[#F5F0E6] text-[#382B25] pt-8 sm:pt-10 lg:pt-12 pb-12 sm:pb-14 lg:pb-16 px-6 sm:px-10 lg:px-14 border-t border-[#382B25]/15 overflow-hidden"
+      className="relative bg-[#F5F0E6] text-[#382B25] pt-4 sm:pt-6 lg:pt-8 pb-6 sm:pb-8 lg:pb-10 px-6 sm:px-10 lg:px-14 border-t border-[#382B25]/15 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto">
         {/* ========================================================================= */}
